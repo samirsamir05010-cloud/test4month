@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fullname{
+    color: white;
+    margin-top: 10px;
+}
+
+body{
+  background-color: black;
+}
+
+.paragraf{
+    color: white;
+}
+
+.like{
+    color: white;
+}
+
+.block{
+    margin: 50px;
+    border: 2px solid white;
+    width: 400px;
+    height: 100px;
+    padding: 10px;
+    
+}
+
+.container{
+   
+}
